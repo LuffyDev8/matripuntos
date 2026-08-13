@@ -1,29 +1,35 @@
 import { StatusBar } from 'expo-status-bar';
-import { SafeAreaView, StyleSheet, Text, View } from 'react-native';
-import { useAppStore } from './src/store/app-store';
+import { SafeAreaView, StyleSheet } from 'react-native';
+import { HomeScreen } from './src/screens/home-screen';
 
 /**
- * Componente raíz de Matripuntos que presenta el estado inicial de la aplicación.
+ * Componente raíz de Matripuntos.
  *
- * @returns Interfaz raíz preparada para conectar pantallas y navegación posteriormente.
+ * Propósito:
+ * Actuar como punto de entrada de la interfaz, envolviendo la pantalla inicial
+ * dentro de un área segura y configurando la barra de estado del sistema.
+ *
+ * Parámetros:
+ * No recibe props.
+ *
+ * Retorno:
+ * Interfaz raíz que renderiza la pantalla inicial de la aplicación.
+ *
+ * Comportamiento:
+ * Delega todo el contenido visual en HomeScreen; este archivo solo aporta el
+ * contenedor seguro y la barra de estado según el esquema del sistema.
  */
 export default function App() {
-  const appName = useAppStore((state) => state.appName);
-
   return (
     <SafeAreaView style={styles.container}>
       <StatusBar style="auto" />
-      <View style={styles.content}>
-        <Text style={styles.title}>{appName}</Text>
-        <Text style={styles.subtitle}>Base inicial lista para construir el producto.</Text>
-      </View>
+      <HomeScreen />
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1 },
-  content: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24 },
-  title: { fontSize: 32, fontWeight: '700' },
-  subtitle: { marginTop: 8, textAlign: 'center', fontSize: 16 },
+  container: {
+    flex: 1,
+  },
 });

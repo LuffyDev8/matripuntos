@@ -1,23 +1,49 @@
 /**
- * Cliente HTTP mínimo para centralizar la construcción de peticiones futuras.
+ * Cliente HTTP mínimo para consultar el backend de Matripuntos.
  *
- * @returns Configuración del cliente mediante funciones reutilizables.
+ * Propósito:
+ * Centralizar la construcción de peticiones HTTP y el tipado de respuestas,
+ * de modo que las pantallas no dependan directamente de fetch ni de URLs.
+ *
+ * Parámetros:
+ * No recibe parámetros.
+ *
+ * Retorno:
+ * Funciones reutilizables para consumir los endpoints del backend.
+ *
+ * Comportamiento:
+ * Todas las peticiones parten de API_BASE_URL y devuelven datos tipados.
+ * Los errores HTTP se propagan como excepciones para que el llamador decida
+ * cómo presentarlos.
  */
-export const apiClient = {
-  /**
-   * Realiza una petición GET y convierte la respuesta JSON al tipo solicitado.
-   *
-   * @param path Ruta relativa respecto al backend.
-   * @returns Promesa con la respuesta tipada.
-   */
-  async get<TResponse>(path: string): Promise<TResponse> {
-    const baseUrl = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:3000/api';
-    const response = await fetch(`${baseUrl}${path}`);
+import { API_BASE_URL, HEALTH_PATH } from '../config/env';
+import type { ApiHealthResponse } from '../types/api';
 
-    if (!response.ok) {
-      throw new Error(`HTTP request failed with status ${response.status}`);
-    }
+/**
+ * Consulta el estado de salud del backend.
+ *
+ * Propósito:
+ * Determinar si el backend está operativo realizando una petición GET al
+ * endpoint /health.
+ *
+ * Parámetros:
+ * No recibe parámetros.
+ *
+ * Retorno:
+ * Promesa con la respuesta tipada ApiHealthResponse si el servicio responde
+ * correctamente.
+ *
+ * Comportamiento:
+ * Lanza una excepción si el backend no responde o devuelve un código de error
+ * HTTP; el llamador la interpreta como backend no disponible.
+ */
+export async function checkBackendHealth(): Promise<ApiHealthResponse> {
+  const url = `${API_BASE_URL}${HEALTH_PATH}`;
+  const response = await fetch(url);
 
-    return (await response.json()) as TResponse;
-  },
-};
+  if (!response.ok) {
+    throw new Error(`Health request failed with status ${response.status}`);
+  }
+
+  return (await response.json()) as ApiHealthResponse;
+}

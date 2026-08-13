@@ -1,0 +1,56 @@
+
+> matripuntos-backend@0.1.0 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m8:30:36 p. m.[0m] Starting compilation in watch mode...
+
+[[90m8:30:53 p. m.[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:57 p. m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:57 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +44ms[39m
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:57 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:57 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHealthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:59 p. m. [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mRealtimeGateway subscribed to the "ping" message[39m[38;5;3m +1835ms[39m
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:59 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +4ms[39m
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:59 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +7ms[39m
+[32m[Nest] 22420  - [39m12/08/2026, 8:30:59 p. m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +7ms[39m
+[2J[3J[H[[90m8:31:36 p. m.[0m] File change detected. Starting incremental compilation...
+
+[[90m8:31:36 p. m.[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m8:31:39 p. m.[0m] File change detected. Starting incremental compilation...
+
+[[90m8:31:39 p. m.[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:43 p. m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:43 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +36ms[39m
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:43 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:43 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHealthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:44 p. m. [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mRealtimeGateway subscribed to the "health:ping" message[39m[38;5;3m +1377ms[39m
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:44 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +5ms[39m
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:44 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +8ms[39m
+[32m[Nest] 39904  - [39m12/08/2026, 8:31:44 p. m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +11ms[39m
+[2J[3J[H[[90m8:32:37 p. m.[0m] File change detected. Starting incremental compilation...
+
+[[90m8:32:37 p. m.[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:41 p. m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:41 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +69ms[39m
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:41 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:41 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHealthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:42 p. m. [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mRealtimeGateway subscribed to the "health:ping" message[39m[38;5;3m +1282ms[39m
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:42 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +4ms[39m
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:42 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +7ms[39m
+[32m[Nest] 45100  - [39m12/08/2026, 8:32:42 p. m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +7ms[39m
+[2J[3J[H[[90m8:47:22 p. m.[0m] File change detected. Starting incremental compilation...
+
+[[90m8:47:23 p. m.[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:25 p. m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:25 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:25 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:25 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHealthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:26 p. m. [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mRealtimeGateway subscribed to the "health:ping" message[39m[38;5;3m +829ms[39m
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:26 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:26 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 55672  - [39m12/08/2026, 8:47:26 p. m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +5ms[39m
