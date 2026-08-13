@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Matripuntos",
+    "slug": "matripuntos",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
