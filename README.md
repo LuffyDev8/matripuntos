@@ -90,6 +90,7 @@ npm start        # o: npm run web
 
 ## Reglas para IA
 
+Antes de inciar toda implementacion leer `.rules/AGENTS.md`.
 Antes de trabajar en backend, leer `.rules/backend-rules.md`.
 Antes de trabajar en frontend, leer `.rules/frontend-rules.md`.
 Para cualquier cambio, aplicar `.rules/global-rules.md`.

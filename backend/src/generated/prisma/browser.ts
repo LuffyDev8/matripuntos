@@ -22,3 +22,8 @@ export * from './enums';
  * 
  */
 export type HealthCheck = Prisma.HealthCheckModel
+/**
+ * Model User
+ * 
+ */
+export type User = Prisma.UserModel

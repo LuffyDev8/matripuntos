@@ -44,3 +44,8 @@ export { Prisma }
  * 
  */
 export type HealthCheck = Prisma.HealthCheckModel
+/**
+ * Model User
+ * 
+ */
+export type User = Prisma.UserModel

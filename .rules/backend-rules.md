@@ -64,3 +64,97 @@ Evitar controladores con lógica de negocio compleja.
 - Habilitar CORS con una política explícita según entorno.
 - Agregar prefijos de API y versionado cuando el proyecto lo requiera.
 - Preparar el backend para logging estructurado, health checks y observabilidad.
+
+# Regla obligatoria de documentación Backend
+
+Antes de crear o modificar cualquier archivo dentro de /backend:
+
+1. Leer .rules/global-rules.md
+2. Leer este archivo.
+3. Aplicar todas las reglas.
+
+## Documentación obligatoria
+
+Todas las siguientes implementaciones deben incluir TSDoc/JSDoc en español:
+
+- Modules
+- Controllers
+- Services
+- DTOs
+- Entities
+- Prisma services
+- Prisma repositories
+- Gateways
+- Guards
+- Interceptors
+- Filters
+- Pipes
+- Providers
+- Helpers
+- Utilities
+- Configurations con lógica
+- Métodos públicos
+- Métodos privados con lógica relevante
+
+## Controllers
+
+Cada endpoint debe documentar:
+
+- objetivo
+- parámetros
+- body
+- respuesta
+- excepciones esperadas
+
+Ejemplo:
+
+/**
+ * Verifica la disponibilidad del backend.
+ *
+ * Propósito:
+ * Proporciona un endpoint ligero para determinar si la API está disponible.
+ *
+ * Parámetros:
+ * No recibe parámetros.
+ *
+ * Retorno:
+ * Devuelve el estado actual del servicio.
+ *
+ * Comportamiento:
+ * No depende de operaciones de negocio ni de la base de datos.
+ */
+
+## Services
+
+Cada método debe documentar:
+
+- responsabilidad
+- argumentos
+- retorno
+- errores posibles
+- comportamiento importante
+
+## DTOs
+
+Cada propiedad no trivial debe explicar:
+
+- propósito
+- formato esperado
+- restricciones relevantes
+
+## Prisma
+
+Toda consulta compleja debe incluir una explicación de:
+
+- qué información obtiene o modifica
+- relaciones involucradas
+- motivo de la consulta
+
+## Gateways
+
+Cada evento Socket.IO debe documentar:
+
+- nombre del evento
+- payload recibido
+- respuesta emitida
+- propósito del evento

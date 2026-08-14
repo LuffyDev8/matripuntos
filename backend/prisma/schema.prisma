@@ -15,3 +15,20 @@ model HealthCheck {
   id        String   @id @default(uuid())
   createdAt DateTime @default(now())
 }
+
+model User {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  passwordHash String
+  userCode  String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Normalización de email: se aplica en el servicio antes de guardar.
+  // - Eliminar espacios externos.
+  // - Convertir a minúsculas.
+
+  // userCode debe ser único y generado automáticamente.
+  // La restricción UNIQUE en la BD actúa como segunda barrera.
+}
