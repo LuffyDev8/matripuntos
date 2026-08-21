@@ -213,8 +213,12 @@ export class AuthService {
         });
       });
 
+      // Tipar explícitamente los parámetros para evitar errors TS7006
+      const err: NodeJS.ErrnoException | null = null;
+      const buf: Buffer = buf;
+
       // Convertir a string de 6 caracteres Mayúsculas del conjunto permitido
-      candidate = Array.from(bytes)
+      candidate = Array.from(buf)
         .map((b) => allowedChars[b % allowedChars.length])
         .slice(0, 6)
         .join('');

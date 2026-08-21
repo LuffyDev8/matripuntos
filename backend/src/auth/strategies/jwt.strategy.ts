@@ -40,8 +40,11 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
   ) {
     super({
       jwtFromRequest: (request: Request) => {
-        const [type, token] = request.headers.authorization?.split(' ') || [];
-        return type === 'Bearer' ? token : null;
+        const data = request.headers.authorization;
+        if (data && data.toString().startsWith('Bearer ')) {
+          return data.toString().replace('Bearer ', '');
+        }
+        return null;
       },
       secretOrKey: process.env.JWT_SECRET || 'matripuntos-jwt-secret',
     });
@@ -64,7 +67,7 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
    *
    * Comportamiento:
    * - Si el usuario no existe, lanza UnauthorizedException.
-   * - Solo adjunta la información mínima necesaria (id, email); no incluye
+   * - Solo adjunta la información mínima necesaria (id, email); no includamos
      passwordHash ni otros datos sensibles.
    */
   async validate(payload: IJwtPayload) {
